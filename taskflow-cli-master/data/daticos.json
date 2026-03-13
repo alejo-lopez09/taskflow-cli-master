@@ -1,0 +1,44 @@
+{
+    "tasks": [
+        {
+            "id": 1,
+            "nombre": "Terminar informe de Scrum",
+            "descripcion": "Completar la documentaciÃ³n del sprint 1",
+            "estado": "pendiente",
+            "prioridad": "alta",
+            "fecha_creacion": "2026-03-11",
+            "fecha_limite": "2026-03-15",
+            "asignado_a": "Sebas"
+        },
+        {
+            "id": 2,
+            "nombre": "Crear estructura del proyecto",
+            "descripcion": "Inicializar repositorio y archivos base",
+            "estado": "en progreso",
+            "prioridad": "media",
+            "fecha_creacion": "2026-03-10",
+            "fecha_limite": "2026-03-12",
+            "asignado_a": "Equipo"
+        },
+        {
+            "id": "3",
+            "nombre": "Crear Tarea",
+            "descripcion": "Hacer la funcion de crear tarea",
+            "estado": "En Proceso",
+            "prioridad": "Media",
+            "fecha_creacion": "12/03/2026",
+            "fecha_limite": "13/03/2026",
+            "asignado_a": "Jessica Urrego"
+        },
+        {
+            "id": 5,
+            "nombre": "Probando otra vez",
+            "descripcion": "Estoy probando el codigo otra ve",
+            "estado": "completada",
+            "prioridad": "alta",
+            "fecha_creacion": "3/12/2026",
+            "fecha_limite": "4/12/2026",
+            "asignado_a": "alejo"
+        }
+    ]
+}
